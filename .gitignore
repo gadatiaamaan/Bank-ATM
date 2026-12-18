@@ -1,0 +1,5 @@
+/target/
+/bank.ledger
+.DS_Store
+.idea/
+*.iml
